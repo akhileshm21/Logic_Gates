@@ -297,8 +297,8 @@ The Exclusive-NOR gate is an inverted XOR gate. It outputs a high (`1`) only whe
    Open the downloaded `Logic_Gates/` directory inside your workspace folder to access the `src/` and `tb/` folders.
 5. **Set Up and Simulate in Vivado:**
    * Launch **AMD Xilinx Vivado 2023.2** and click **Create Project** (select *RTL Project*).
-   * Add your chosen Verilog gate module from the `src/` directory (e.g., `src/1_and_gate/And_Data.v`) as a **Design Source**.
-   * Add the corresponding testbench from the `tb/` directory (e.g., `tb/1_and_tb.v`) as a **Simulation Source**.
+   * Add your chosen Verilog gate module from the `src/` directory .
+   * Add the corresponding testbench from the `tb/` directory .
    * Click **Run Simulation** $\rightarrow$ **Run Behavioral Simulation** in the Flow Navigator to inspect the waveform.
 
 
