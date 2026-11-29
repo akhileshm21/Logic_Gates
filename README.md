@@ -314,7 +314,6 @@ The Exclusive-NOR gate is an inverted XOR gate. It outputs a high (`1`) only whe
 *B.Tech in Electronics and Communication Engineering (ECE), 2nd Year*  
 Building a robust digital electronics portfolio to deepen my understanding and knowledge in  processor architecture.
 
-[![GitHub Profile](https://shields.io)](https://github.com/akhileshm21)
 
 
 
