@@ -290,7 +290,7 @@ The Exclusive-NOR gate is an inverted XOR gate. It outputs a high (`1`) only whe
 3. **Clone the Repository:**
    Download the source files and testbenches from GitHub:
    ```bash
-   git clone [https://github.com](https://github.com/akhileshm21/Logic_Gates)
+   git clone https://github.com/akhileshm21/Logic_Gates
    ```
 4. **Verify Local Files:**
    Open the downloaded `Logic_Gates/` directory inside your workspace folder to access the `src/` and `tb/` folders.
